@@ -1,3 +1,5 @@
+
+
 # modern-java-web-scaffold [![Build Status](https://travis-ci.org/lavenderx/modern-java-web-scaffold.svg?branch=master)](https://travis-ci.org/lavenderx/modern-java-web-scaffold)
 
 ## Introduction
@@ -25,7 +27,7 @@ For frontend application:
 Using *Vue.js* for the ViewModel, *Webpack* as module bundler, *Express* as frontend server, *PM2* as production process manager for Node.js applications.
 ```
 npm install
-npm start  // the same as `node server.js`
+npm start  // the same as `babel-node server`
 npm run build  // for production build
 
 ```
